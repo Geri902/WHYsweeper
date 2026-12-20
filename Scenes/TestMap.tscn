@@ -1,0 +1,122 @@
+[gd_scene format=3 uid="uid://dmm3bcnqdesao"]
+
+[ext_resource type="PackedScene" uid="uid://snmc54gl8fam" path="res://Scenes/NonMap/base.tscn" id="1_n6t57"]
+[ext_resource type="PackedScene" uid="uid://q1mqxpb27lfk" path="res://Scenes/NonMap/lead.tscn" id="2_qg828"]
+[ext_resource type="PackedScene" uid="uid://lpf45xulwbu0" path="res://Scenes/NonMap/sub.tscn" id="3_0314m"]
+
+[node name="TestMap" type="Node2D" unique_id=1658441696]
+
+[node name="Base" parent="." unique_id=12936045 instance=ExtResource("1_n6t57")]
+
+[node name="Lead" parent="Base" unique_id=1015702798 instance=ExtResource("2_qg828")]
+position = Vector2(0, -273)
+
+[node name="Lead7" parent="Base/Lead" unique_id=909205266 instance=ExtResource("2_qg828")]
+position = Vector2(0, -273)
+
+[node name="Sub" parent="Base/Lead/Lead7" unique_id=1724256557 instance=ExtResource("3_0314m")]
+position = Vector2(235, 137)
+
+[node name="Lead7" parent="Base/Lead/Lead7" unique_id=2100636514 instance=ExtResource("2_qg828")]
+position = Vector2(0, -273)
+
+[node name="Sub" parent="Base/Lead/Lead7/Lead7" unique_id=942210535 instance=ExtResource("3_0314m")]
+position = Vector2(235, 137)
+
+[node name="Sub" parent="Base/Lead/Lead7/Lead7/Sub" unique_id=587491424 instance=ExtResource("3_0314m")]
+position = Vector2(235, 137)
+
+[node name="Lead2" parent="Base" unique_id=1020160129 instance=ExtResource("2_qg828")]
+position = Vector2(236.6, -136.6)
+rotation = 1.0471976
+
+[node name="Lead7" parent="Base/Lead2" unique_id=937489414 instance=ExtResource("2_qg828")]
+position = Vector2(0, -273)
+
+[node name="Sub2" parent="Base/Lead2/Lead7" unique_id=457371597 instance=ExtResource("3_0314m")]
+position = Vector2(235, 137)
+
+[node name="Lead7" parent="Base/Lead2/Lead7" unique_id=1323347441 instance=ExtResource("2_qg828")]
+position = Vector2(0, -273)
+
+[node name="Sub" parent="Base/Lead2/Lead7/Lead7" unique_id=870573663 instance=ExtResource("3_0314m")]
+position = Vector2(235, 137)
+
+[node name="Sub" parent="Base/Lead2/Lead7/Lead7/Sub" unique_id=716898646 instance=ExtResource("3_0314m")]
+position = Vector2(235, 137)
+
+[node name="Lead3" parent="Base" unique_id=428574360 instance=ExtResource("2_qg828")]
+position = Vector2(236.6, 136.6)
+rotation = 2.0943952
+
+[node name="Lead7" parent="Base/Lead3" unique_id=606457329 instance=ExtResource("2_qg828")]
+position = Vector2(0, -273)
+
+[node name="Sub2" parent="Base/Lead3/Lead7" unique_id=634184547 instance=ExtResource("3_0314m")]
+position = Vector2(235, 137)
+
+[node name="Lead7" parent="Base/Lead3/Lead7" unique_id=1302372570 instance=ExtResource("2_qg828")]
+position = Vector2(0, -273)
+
+[node name="Sub" parent="Base/Lead3/Lead7/Lead7" unique_id=1926939648 instance=ExtResource("3_0314m")]
+position = Vector2(235, 137)
+
+[node name="Sub" parent="Base/Lead3/Lead7/Lead7/Sub" unique_id=745463531 instance=ExtResource("3_0314m")]
+position = Vector2(235, 137)
+
+[node name="Lead4" parent="Base" unique_id=1414002389 instance=ExtResource("2_qg828")]
+position = Vector2(0, 273)
+rotation = -3.1415925
+
+[node name="Lead7" parent="Base/Lead4" unique_id=1584481093 instance=ExtResource("2_qg828")]
+position = Vector2(0, -273)
+
+[node name="Sub2" parent="Base/Lead4/Lead7" unique_id=1647682136 instance=ExtResource("3_0314m")]
+position = Vector2(235, 137)
+
+[node name="Lead7" parent="Base/Lead4/Lead7" unique_id=1569725127 instance=ExtResource("2_qg828")]
+position = Vector2(0, -273)
+
+[node name="Sub" parent="Base/Lead4/Lead7/Lead7" unique_id=1243650884 instance=ExtResource("3_0314m")]
+position = Vector2(235, 137)
+
+[node name="Sub" parent="Base/Lead4/Lead7/Lead7/Sub" unique_id=320955410 instance=ExtResource("3_0314m")]
+position = Vector2(235, 137)
+
+[node name="Lead5" parent="Base" unique_id=771150473 instance=ExtResource("2_qg828")]
+position = Vector2(-236.6, 136.6)
+rotation = -2.094395
+
+[node name="Lead7" parent="Base/Lead5" unique_id=199538856 instance=ExtResource("2_qg828")]
+position = Vector2(0, -273)
+
+[node name="Sub2" parent="Base/Lead5/Lead7" unique_id=848020837 instance=ExtResource("3_0314m")]
+position = Vector2(235, 137)
+
+[node name="Lead7" parent="Base/Lead5/Lead7" unique_id=986090955 instance=ExtResource("2_qg828")]
+position = Vector2(0, -273)
+
+[node name="Sub" parent="Base/Lead5/Lead7/Lead7" unique_id=2065301651 instance=ExtResource("3_0314m")]
+position = Vector2(235, 137)
+
+[node name="Sub" parent="Base/Lead5/Lead7/Lead7/Sub" unique_id=855095933 instance=ExtResource("3_0314m")]
+position = Vector2(235, 137)
+
+[node name="Lead6" parent="Base" unique_id=2064228185 instance=ExtResource("2_qg828")]
+position = Vector2(-236.6, -136.6)
+rotation = -1.0471977
+
+[node name="Lead7" parent="Base/Lead6" unique_id=961686855 instance=ExtResource("2_qg828")]
+position = Vector2(0, -273)
+
+[node name="Sub2" parent="Base/Lead6/Lead7" unique_id=1870887430 instance=ExtResource("3_0314m")]
+position = Vector2(235, 137)
+
+[node name="Lead7" parent="Base/Lead6/Lead7" unique_id=479788535 instance=ExtResource("2_qg828")]
+position = Vector2(0, -273)
+
+[node name="Sub" parent="Base/Lead6/Lead7/Lead7" unique_id=57278280 instance=ExtResource("3_0314m")]
+position = Vector2(235, 137)
+
+[node name="Sub" parent="Base/Lead6/Lead7/Lead7/Sub" unique_id=1673473567 instance=ExtResource("3_0314m")]
+position = Vector2(235, 137)

@@ -1,0 +1,108 @@
+[gd_scene format=3 uid="uid://snmc54gl8fam"]
+
+[ext_resource type="Texture2D" uid="uid://ghdr6x6x3tf7" path="res://Assets/shapes/Hexagon.svg" id="1_ug8la"]
+[ext_resource type="Texture2D" uid="uid://dvkkf45p5kjf" path="res://Assets/shapes/square.svg" id="2_rqhxf"]
+[ext_resource type="Texture2D" uid="uid://cu2jlkiow2hh0" path="res://Assets/shapes/triangle.svg" id="3_rqhxf"]
+
+[node name="Base" type="Node2D" unique_id=12936045]
+
+[node name="Hexagon" type="Node2D" parent="." unique_id=1049399011]
+
+[node name="Sprite" type="Sprite2D" parent="Hexagon" unique_id=1149306528]
+modulate = Color(1, 0, 0, 1)
+texture = ExtResource("1_ug8la")
+
+[node name="Square1" type="Node2D" parent="." unique_id=1613160139]
+
+[node name="Sprite" type="Sprite2D" parent="Square1" unique_id=1313392851]
+modulate = Color(0.36862746, 0, 0, 1)
+position = Vector2(0, -136.5)
+texture = ExtResource("2_rqhxf")
+
+[node name="Square2" type="Node2D" parent="." unique_id=891660160]
+
+[node name="Sprite" type="Sprite2D" parent="Square2" unique_id=856156386]
+modulate = Color(0.36862746, 0, 0, 1)
+position = Vector2(118.3, -68.3)
+rotation = 1.0471976
+texture = ExtResource("2_rqhxf")
+
+[node name="Square3" type="Node2D" parent="." unique_id=103940460]
+
+[node name="Sprite" type="Sprite2D" parent="Square3" unique_id=944950835]
+modulate = Color(0.36862746, 0, 0, 1)
+position = Vector2(118.3, 68.3)
+rotation = 2.0943952
+texture = ExtResource("2_rqhxf")
+
+[node name="Square4" type="Node2D" parent="." unique_id=1467564112]
+
+[node name="Sprite" type="Sprite2D" parent="Square4" unique_id=602485176]
+modulate = Color(0.36862746, 0, 0, 1)
+position = Vector2(0, 136.5)
+rotation = -3.1415925
+texture = ExtResource("2_rqhxf")
+
+[node name="Square5" type="Node2D" parent="." unique_id=659918547]
+
+[node name="Sprite" type="Sprite2D" parent="Square5" unique_id=1268245428]
+modulate = Color(0.36862746, 0, 0, 1)
+position = Vector2(-118.3, 68.3)
+rotation = -2.094395
+texture = ExtResource("2_rqhxf")
+
+[node name="Square6" type="Node2D" parent="." unique_id=798342022]
+
+[node name="Sprite" type="Sprite2D" parent="Square6" unique_id=579237206]
+modulate = Color(0.36862746, 0, 0, 1)
+position = Vector2(-118.3, -68.3)
+rotation = -1.0471977
+texture = ExtResource("2_rqhxf")
+
+[node name="Triangle1" type="Node2D" parent="." unique_id=345937444]
+
+[node name="Sprite" type="Sprite2D" parent="Triangle1" unique_id=84573379]
+modulate = Color(0.70980394, 0, 0, 1)
+position = Vector2(71.6, -124.1)
+rotation = -2.6179938
+texture = ExtResource("3_rqhxf")
+
+[node name="Triangle2" type="Node2D" parent="." unique_id=108015785]
+
+[node name="Sprite" type="Sprite2D" parent="Triangle2" unique_id=876413821]
+modulate = Color(0.70980394, 0, 0, 1)
+position = Vector2(143.3, 0)
+rotation = -1.5707964
+texture = ExtResource("3_rqhxf")
+
+[node name="Triangle3" type="Node2D" parent="." unique_id=496887966]
+
+[node name="Sprite" type="Sprite2D" parent="Triangle3" unique_id=1049455100]
+modulate = Color(0.70980394, 0, 0, 1)
+position = Vector2(71.6, 124.1)
+rotation = -0.5235988
+texture = ExtResource("3_rqhxf")
+
+[node name="Triangle4" type="Node2D" parent="." unique_id=942976336]
+
+[node name="Sprite" type="Sprite2D" parent="Triangle4" unique_id=707095293]
+modulate = Color(0.70980394, 0, 0, 1)
+position = Vector2(-71.6, 124.1)
+rotation = 0.5235988
+texture = ExtResource("3_rqhxf")
+
+[node name="Triangle5" type="Node2D" parent="." unique_id=642284215]
+
+[node name="Sprite" type="Sprite2D" parent="Triangle5" unique_id=272865100]
+modulate = Color(0.70980394, 0, 0, 1)
+position = Vector2(-143.3, 0)
+rotation = 1.5707964
+texture = ExtResource("3_rqhxf")
+
+[node name="Triangle6" type="Node2D" parent="." unique_id=1399826191]
+
+[node name="Sprite" type="Sprite2D" parent="Triangle6" unique_id=469646753]
+modulate = Color(0.70980394, 0, 0, 1)
+position = Vector2(-71.6, -124.1)
+rotation = 2.6179938
+texture = ExtResource("3_rqhxf")

@@ -1,0 +1,68 @@
+[gd_scene format=3 uid="uid://q1mqxpb27lfk"]
+
+[ext_resource type="Texture2D" uid="uid://ghdr6x6x3tf7" path="res://Assets/shapes/Hexagon.svg" id="1_is2vj"]
+[ext_resource type="Texture2D" uid="uid://dvkkf45p5kjf" path="res://Assets/shapes/square.svg" id="2_8wspc"]
+[ext_resource type="Texture2D" uid="uid://cu2jlkiow2hh0" path="res://Assets/shapes/triangle.svg" id="3_oa6yp"]
+
+[node name="Lead" type="Node2D" unique_id=12936045]
+
+[node name="Hexagon" type="Node2D" parent="." unique_id=206356545]
+
+[node name="Sprite" type="Sprite2D" parent="Hexagon" unique_id=1149306528]
+modulate = Color(0, 1, 0, 1)
+texture = ExtResource("1_is2vj")
+
+[node name="Square1" type="Node2D" parent="." unique_id=324901301]
+
+[node name="Sprite" type="Sprite2D" parent="Square1" unique_id=579237206]
+modulate = Color(0, 0.41960785, 0, 1)
+position = Vector2(-118.3, -68.3)
+rotation = -1.0471977
+texture = ExtResource("2_8wspc")
+
+[node name="Square2" type="Node2D" parent="." unique_id=1881685198]
+
+[node name="Sprite" type="Sprite2D" parent="Square2" unique_id=1313392851]
+modulate = Color(0, 0.41960785, 0, 1)
+position = Vector2(0, -136.5)
+texture = ExtResource("2_8wspc")
+
+[node name="Square3" type="Node2D" parent="." unique_id=1145994196]
+
+[node name="Sprite" type="Sprite2D" parent="Square3" unique_id=856156386]
+modulate = Color(0, 0.41960785, 0, 1)
+position = Vector2(118.3, -68.3)
+rotation = 1.0471976
+texture = ExtResource("2_8wspc")
+
+[node name="Square4" type="Node2D" parent="." unique_id=1145740762]
+
+[node name="Sprite" type="Sprite2D" parent="Square4" unique_id=944950835]
+modulate = Color(0, 0.41960785, 0, 1)
+position = Vector2(118.3, 68.3)
+rotation = 2.0943952
+texture = ExtResource("2_8wspc")
+
+[node name="Triangle1" type="Node2D" parent="." unique_id=245276008]
+
+[node name="Sprite" type="Sprite2D" parent="Triangle1" unique_id=469646753]
+modulate = Color(0, 0.7529412, 0, 1)
+position = Vector2(-71.6, -124.1)
+rotation = 2.6179938
+texture = ExtResource("3_oa6yp")
+
+[node name="Triangle2" type="Node2D" parent="." unique_id=481459952]
+
+[node name="Sprite" type="Sprite2D" parent="Triangle2" unique_id=84573379]
+modulate = Color(0, 0.7529412, 0, 1)
+position = Vector2(71.6, -124.1)
+rotation = -2.6179938
+texture = ExtResource("3_oa6yp")
+
+[node name="Triangle3" type="Node2D" parent="." unique_id=356814506]
+
+[node name="Sprite" type="Sprite2D" parent="Triangle3" unique_id=876413821]
+modulate = Color(0, 0.7529412, 0, 1)
+position = Vector2(143.3, 0)
+rotation = -1.5707964
+texture = ExtResource("3_oa6yp")
